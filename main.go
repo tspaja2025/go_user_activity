@@ -59,7 +59,7 @@ func printActivity(events []Event) {
 }
 
 func githubActivity(username string) ([]Event, error) {
-	url := fmt.Sprintf("https://api.github.com/users/%s/events/public", username)
+	url := fmt.Sprintf("https://api.github.com/users/%s/events", username)
 
 	request, err := http.NewRequest("GET", url, nil)
 	if err != nil {
