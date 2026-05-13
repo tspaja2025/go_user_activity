@@ -13,8 +13,8 @@ Check out the project details [roadmap.sh](https://roadmap.sh/projects/github-us
 Clone the repository:
 
 ```bash
-git clone https://github.com/tspaja2025/go_tasks_cli.git
-cd go_tasks_cli
+git clone https://github.com/tspaja2025/go_user_activity.git
+cd go_user_activity
 ```
 
 Run the application:
