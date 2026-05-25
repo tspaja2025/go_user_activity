@@ -3,7 +3,7 @@
 A simple command-line Github user activity built with Go.
 
 ## Roadmap.sh beginner project
-This project was created as a part of Task Tracker beginner project.
+This project was created as a part of github user activity beginner project.
 Check out the project details [roadmap.sh](https://roadmap.sh/projects/github-user-activity)
 
 ---
